@@ -1,8 +1,32 @@
 {
   "forms": [
     {
+      "id": "bar",
+      "image": "product-aluminum-bar.jpg",
+      "img": [
+        1200,
+        900
+      ]
+    },
+    {
       "id": "plate",
       "image": "product-aluminum-plate.jpg",
+      "img": [
+        1200,
+        900
+      ]
+    },
+    {
+      "id": "profile",
+      "image": "product-aluminum-profile.jpg",
+      "img": [
+        1200,
+        900
+      ]
+    },
+    {
+      "id": "tube",
+      "image": "product-aluminum-tube.jpg",
       "img": [
         1200,
         900
@@ -19,30 +43,6 @@
     {
       "id": "foil",
       "image": "product-aluminum-foil.jpg",
-      "img": [
-        1200,
-        900
-      ]
-    },
-    {
-      "id": "bar",
-      "image": "product-aluminum-bar.jpg",
-      "img": [
-        1200,
-        900
-      ]
-    },
-    {
-      "id": "tube",
-      "image": "product-aluminum-tube.jpg",
-      "img": [
-        1200,
-        900
-      ]
-    },
-    {
-      "id": "profile",
-      "image": "product-aluminum-profile.jpg",
       "img": [
         1200,
         900
@@ -767,7 +767,15 @@
       "gallery": [
         "gal-4032-1.jpg"
       ],
-      "cardImg": "gal-4032-1.jpg"
+      "cardImg": "gal-4032-1.jpg",
+      "supply": {
+        "stock": {
+          "range": "Ø 6 – 80 mm"
+        },
+        "custom": {
+          "range": "Ø 80 – 300 mm"
+        }
+      }
     },
     {
       "id": "4045",

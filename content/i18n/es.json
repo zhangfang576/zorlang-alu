@@ -55,8 +55,8 @@
   },
   "home": {
     "eyebrow": "Directo de laminadora · Exportación desde 2006",
-    "h1": "Aluminio en placa, bobina, papel de aluminio, barra, tubo y perfil — directo de fábrica",
-    "sub": "Veintitrés aleaciones, seis formas de producto, certificados de colada e inspección de terceros en cada envío. Exportamos a más de 40 países desde Luoyang, Henan.",
+    "h1": "Barra, chapa, bobina, foil, tubo y perfil de aluminio — series cortas, directo de fábrica",
+    "sub": "Veintitrés aleaciones, seis formas de producto. Las medidas en stock salen desde una pieza y se cortan a medida en planta; las coladas especiales siguen su especificación. Certificado de colada e inspección de terceros en cada envío, más de 40 países desde Luoyang, Henan.",
     "ctaSecondary": "Ver aleaciones",
     "trust": [
       "Sistema de calidad ISO 9001",
@@ -90,7 +90,12 @@
       "Corte a medida, corte longitudinal, aserrado y anodizado propios.",
       "Embalaje de exportación fotografiado por palé."
     ],
-    "heroAlt": "Bobinas de aluminio apiladas en el almacén de una planta de laminación"
+    "heroAlt": "Bobinas de aluminio apiladas en el almacén de una planta de laminación",
+    "service": [
+      "Mínimo 1 pieza en medidas de stock",
+      "Corte a medida en planta",
+      "Cotización en 24 horas"
+    ]
   },
   "products": {
     "h1": "Productos de aluminio por forma y aleación",
@@ -116,7 +121,7 @@
     "certTitle": "Certificación e informes",
     "certBody": "Certificado de colada por cada colada, informe de inspección dimensional e inspección de terceros SGS o BV a petición. Los certificados viajan con los documentos de embarque.",
     "inquiryTitle": "Solicite precio para esta aleación",
-    "inquirySub": "La aleación y el espesor vienen rellenados desde esta página; cámbielos si necesita otra cosa.",
+    "inquirySub": "La aleación y las medidas vienen rellenadas desde esta página; cámbielas si necesita otra cosa.",
     "relatedTitle": "Todas las aleaciones",
     "downloadNote": "PDF de 1 página, generado a partir de los datos de esta página.",
     "usesTitle": "Aplicaciones principales",
@@ -247,7 +252,9 @@
     "askTitle": "Envíe su especificación",
     "askSub": "Con aleación, temple, espesor, ancho y cantidad basta para cotizar. Los planos son bienvenidos.",
     "appsTitle": "Dónde se utiliza",
-    "lengthCol": "Longitud / embalaje"
+    "lengthCol": "Longitud / embalaje",
+    "diameterCol": "Diámetro",
+    "standardCol": "Norma"
   },
   "formPages": {
     "sheet": {
@@ -437,6 +444,45 @@
           "El anodizado, el corte y el taladrado son todos propios. El espesor de la capa y el color se acuerdan contra una muestra antes de la corrida."
         ]
       ]
+    },
+    "bar": {
+      "image": "bar",
+      "imageFile": "product-aluminum-bar.jpg",
+      "h1": "Barra redonda de aluminio: cortada a medida, desde una barra",
+      "metaTitle": "Proveedor de barra redonda de aluminio — 2011, 2017, 4032 | ZORLANG",
+      "metaDesc": "Barras redondas en 2011-T3, 2017-T4 y 4032-T6 de Ø6 a Ø300 mm. Las medidas de stock salen desde una barra, cortadas a medida, con certificado de colada.",
+      "lead": "La barra redonda es donde el aluminio deja de ser materia prima. Una aleación para pistones, una de mecanizado libre y una de uso general se ven igual en un estante y no se comportan igual bajo la herramienta: la aleación y el diámetro importan más que el precio por kilo.",
+      "body": [
+        "Tenemos 4032-T6 en barra hasta Ø80 mm y lo cortamos a su medida; por encima, la aleación se extruye por pedido. El 2017-T4 cubre el torneado general y los pistones cuando no se exige 4032, y el 2011-T3 es la opción de mecanizado libre para piezas de serie.",
+        "Cada barra sale con certificado de colada que indica la colada, la composición y las propiedades mecánicas. La tolerancia de diámetro sigue la norma citada en esta página; si su plano pide algo más ajustado, envíelo y confirmamos antes de cortar."
+      ],
+      "note": "Otras aleaciones — 1050, 1100, 5052, 5083, 5A06, 6005A, 6061, 6063, 6082 y 7005 — se suministran como barra bajo consulta.",
+      "alloys": [
+        "2011",
+        "2017",
+        "4032"
+      ],
+      "apps": [
+        "Pistones e insertos de culata",
+        "Piezas de decoletaje y racores",
+        "Ejes, casquillos y pasadores",
+        "Cuerpos de válvula y colectores",
+        "Material para ánodos y barras colectoras"
+      ],
+      "faq": [
+        [
+          "¿Puedo pedir una sola barra?",
+          "Sí. Las medidas de stock se cortan a medida y salen desde una barra. No hay mínimo de fábrica en artículos de stock: el mínimo aplica solo a la fabricación a pedido."
+        ],
+        [
+          "¿Qué diferencia hay entre 4032 y 2017?",
+          "El 4032 tiene alrededor del 12 % de silicio, lo que mantiene el pistón ajustado en su cilindro al calentarse y conserva resistencia en caliente. El 2017-T4 se mecaniza con más libertad y es más barato, pero se dilata un 20 % más por grado. Para un pistón caliente y muy cargado, el 4032 es la respuesta correcta."
+        ],
+        [
+          "¿Qué tolerancia de diámetro aplica?",
+          "La de la norma citada en esta página: EN 755-2 o ASTM B221. Es posible una tolerancia más ajustada en barra torneada; envíe el plano y confirmamos antes de cortar."
+        ]
+      ]
     }
   },
   "specMap": {
@@ -461,5 +507,19 @@
     "Elongation A": "alargamiento A",
     "Hardness": "dureza",
     "remainder": "resto"
+  },
+  "supply": {
+    "title": "Cómo comprar esta aleación",
+    "sub": "Dos vías: las medidas que tenemos en stock y la fabricación según su especificación. Ambas con el mismo certificado.",
+    "colMode": "Modo de suministro",
+    "colRange": "Rango de medidas",
+    "colMoq": "Cantidad mínima",
+    "modeStock": "Desde stock",
+    "modeCustom": "Fabricación a pedido",
+    "stockOnRequest": "Lista de stock actual bajo consulta",
+    "stockMoq": "1 pieza",
+    "customMoq": "Cantidad confirmada por pedido",
+    "moqOneHeat": "33 t — una colada completa",
+    "note": "Las medidas de stock se cortan a medida en planta. Las fabricaciones especiales se programan por colada; el mínimo exacto depende de la aleación y el diámetro y lo confirmamos por escrito antes de comprometer nada."
   }
 }

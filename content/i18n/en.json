@@ -55,8 +55,8 @@
   },
   "home": {
     "eyebrow": "Mill direct · Export since 2006",
-    "h1": "Aluminium plate, coil, foil, bar, tube and profile — direct from the mill",
-    "sub": "Twenty-three alloys, six product forms, mill test certificates and third-party inspection on every shipment. Shipped to 40+ countries from Luoyang, Henan.",
+    "h1": "Aluminium bar, plate, coil, foil, tube and profile — small lots, mill direct",
+    "sub": "Twenty-three alloys, six product forms. Stock sizes ship from a single piece and are cut to length in-house; mill runs follow your specification. Mill test certificate and third-party inspection on every shipment, 40+ countries from Luoyang, Henan.",
     "ctaSecondary": "Browse alloys",
     "trust": [
       "ISO 9001 quality system",
@@ -91,7 +91,12 @@
       "Export packing photographed per pallet."
     ],
     "metaDesc": "Aluminium (aluminum) sheet, plate, coil, foil, bar, tube and profile from a mill in Luoyang, China. 23 alloys, mill test certificate, cut to size.",
-    "heroAlt": "Aluminium coils stacked in the warehouse of a rolling mill"
+    "heroAlt": "Aluminium coils stacked in the warehouse of a rolling mill",
+    "service": [
+      "1 piece minimum on stock sizes",
+      "Cut to length in-house",
+      "Quotation within 24 hours"
+    ]
   },
   "products": {
     "h1": "Aluminium products by form and alloy",
@@ -119,7 +124,7 @@
     "certTitle": "Certification and reports",
     "certBody": "Mill test certificate per heat, dimensional inspection report, and SGS or BV third-party inspection on request. Certificates travel with the shipping documents.",
     "inquiryTitle": "Request a quote for this alloy",
-    "inquirySub": "Alloy and thickness are pre-filled from this page — change them if you need something else.",
+    "inquirySub": "Alloy and size are pre-filled from this page — change them if you need something else.",
     "relatedTitle": "All grades",
     "downloadNote": "PDF, 1 page, generated from the data on this page.",
     "usesTitle": "Main applications",
@@ -266,7 +271,9 @@
     "askTitle": "Send your specification",
     "askSub": "Alloy, temper, thickness, width and quantity is enough to quote from. Drawings welcome.",
     "appsTitle": "Where it goes",
-    "lengthCol": "Length / packing"
+    "lengthCol": "Length / packing",
+    "diameterCol": "Diameter",
+    "standardCol": "Standard"
   },
   "formPages": {
     "sheet": {
@@ -456,6 +463,59 @@
           "Anodising, cutting and drilling are all in house. Coating thickness and colour are agreed against a sample before the run."
         ]
       ]
+    },
+    "bar": {
+      "image": "bar",
+      "imageFile": "product-aluminum-bar.jpg",
+      "h1": "Aluminium round bar: cut to length, from a single bar",
+      "metaTitle": "Aluminium Round Bar Supplier — 2011, 2017, 4032 | ZORLANG",
+      "metaDesc": "Aluminium round bar in 2011-T3, 2017-T4 and 4032-T6 from Ø6 to Ø300 mm. Stock sizes ship from one bar, cut to length, with a mill test certificate.",
+      "lead": "Round bar is where aluminium stops being a commodity. A piston alloy, a free-machining alloy and a general-purpose alloy look identical on a shelf and behave nothing alike under a tool — so the grade and the diameter matter more than the price per kilo.",
+      "body": [
+        "We hold 4032-T6 as bar up to Ø80 mm and cut it to your length; above that the grade is extruded on a mill run. 2017-T4 covers general turning and piston work where 4032 is not specified, and 2011-T3 is the free-machining choice for high-volume screw parts.",
+        "Every bar leaves with a mill test certificate naming the heat, the chemistry and the mechanicals. Diameter tolerance follows the standard cited on this page; if your drawing calls for something tighter, send the drawing and we confirm before cutting."
+      ],
+      "note": "Other grades — 1050, 1100, 5052, 5083, 5A06, 6005A, 6061, 6063, 6082 and 7005 — are supplied as bar on request.",
+      "alloys": [
+        "2011",
+        "2017",
+        "4032"
+      ],
+      "apps": [
+        "Pistons and cylinder-head inserts",
+        "Screw-machine parts and fittings",
+        "Shafts, bushes and pins",
+        "Valve bodies and manifolds",
+        "Anode and busbar stock"
+      ],
+      "faq": [
+        [
+          "Can I order a single bar?",
+          "Yes. Stock sizes are cut to length and ship from one bar. There is no mill minimum on stock items — the minimum applies only to a mill run."
+        ],
+        [
+          "What is the difference between 4032 and 2017?",
+          "4032 carries about 12 % silicon, which keeps a piston tight in its bore as it heats up and holds strength at temperature. 2017-T4 machines more freely and costs less, but expands roughly 20 % more per degree. For a hot, high-load piston, 4032 is the right answer."
+        ],
+        [
+          "Which diameter tolerance applies?",
+          "The standard named on this page — EN 755-2 or ASTM B221. Tighter tolerances are possible on a turned bar; send the drawing and we confirm before cutting."
+        ]
+      ]
     }
+  },
+  "supply": {
+    "title": "How you can buy this alloy",
+    "sub": "Two ways in: stock sizes we hold, and mill runs made to your specification. Both carry the same certificate.",
+    "colMode": "Supply mode",
+    "colRange": "Size range",
+    "colMoq": "Minimum quantity",
+    "modeStock": "From stock",
+    "modeCustom": "Mill run",
+    "stockOnRequest": "Current stock list on request",
+    "stockMoq": "1 piece",
+    "customMoq": "Quantity confirmed per order",
+    "moqOneHeat": "33 t — one full heat",
+    "note": "Stock sizes are cut to length in-house. Mill runs are scheduled by the heat; the exact minimum depends on alloy and diameter, and we confirm it in writing before you commit."
   }
 }

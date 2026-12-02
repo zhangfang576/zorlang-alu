@@ -55,8 +55,8 @@
   },
   "home": {
     "eyebrow": "Direct usine · Export depuis 2006",
-    "h1": "Aluminium en plaque, bobine, feuille, barre, tube et profilé — directement de l'usine",
-    "sub": "Vingt-trois alliages, six formes de produits, certificats de coulée et inspection par tierce partie sur chaque expédition. Expéditions vers plus de 40 pays depuis Luoyang, Henan.",
+    "h1": "Barre, tôle, bobine, feuille, tube et profilé aluminium — petites séries, direct usine",
+    "sub": "Vingt-trois alliages, six formes de produits. Les dimensions en stock partent à partir d'une pièce et sont coupées à longueur dans nos ateliers ; les fabrications spéciales suivent votre cahier des charges. Certificat de coulée et inspection tierce sur chaque expédition, 40+ pays depuis Luoyang, Henan.",
     "ctaSecondary": "Parcourir les alliages",
     "trust": [
       "Système qualité ISO 9001",
@@ -90,7 +90,12 @@
       "Coupe à longueur, refendage, sciage et anodisation en interne.",
       "Emballage export photographié par palette."
     ],
-    "heroAlt": "Bobines d'aluminium empilées dans l'entrepôt d'une usine de laminage"
+    "heroAlt": "Bobines d'aluminium empilées dans l'entrepôt d'une usine de laminage",
+    "service": [
+      "1 pièce minimum sur les dimensions en stock",
+      "Coupe à longueur en interne",
+      "Devis sous 24 heures"
+    ]
   },
   "products": {
     "h1": "Produits aluminium par forme et par alliage",
@@ -116,7 +121,7 @@
     "certTitle": "Certification et rapports",
     "certBody": "Certificat de coulée par coulée, rapport de contrôle dimensionnel et inspection par tierce partie SGS ou BV sur demande. Les certificats accompagnent les documents d'expédition.",
     "inquiryTitle": "Demander un devis pour cet alliage",
-    "inquirySub": "L'alliage et l'épaisseur sont préremplis depuis cette page — modifiez-les si vous avez besoin d'autre chose.",
+    "inquirySub": "L'alliage et les dimensions sont préremplis depuis cette page — modifiez-les si vous avez besoin d'autre chose.",
     "relatedTitle": "Tous les alliages",
     "downloadNote": "PDF, 1 page, généré à partir des données de cette page.",
     "usesTitle": "Applications principales",
@@ -247,7 +252,9 @@
     "askTitle": "Envoyez votre cahier des charges",
     "askSub": "Alliage, état métallurgique, épaisseur, largeur et quantité suffisent pour chiffrer. Les plans sont bienvenus.",
     "appsTitle": "Où va le métal",
-    "lengthCol": "Longueur / conditionnement"
+    "lengthCol": "Longueur / conditionnement",
+    "diameterCol": "Diamètre",
+    "standardCol": "Norme"
   },
   "formPages": {
     "sheet": {
@@ -437,6 +444,45 @@
           "Anodisation, coupe et perçage sont tous réalisés en interne. L'épaisseur et la couleur du revêtement sont convenues sur échantillon avant la série."
         ]
       ]
+    },
+    "bar": {
+      "image": "bar",
+      "imageFile": "product-aluminum-bar.jpg",
+      "h1": "Barre ronde aluminium : coupée à longueur, dès une barre",
+      "metaTitle": "Fournisseur de barres rondes aluminium — 2011, 2017, 4032 | ZORLANG",
+      "metaDesc": "Barres rondes en 2011-T3, 2017-T4 et 4032-T6, de Ø6 à Ø300 mm. Les dimensions en stock partent dès une barre, coupées à longueur, avec certificat de coulée.",
+      "lead": "La barre ronde est l'endroit où l'aluminium cesse d'être une matière première. Un alliage pour pistons, un alliage de décolletage et un alliage d'usage général se ressemblent sur une étagère et ne se comportent pas du tout de la même façon sous la broche : la nuance et le diamètre comptent plus que le prix au kilo.",
+      "body": [
+        "Nous tenons le 4032-T6 en barre jusqu'à Ø80 mm et le coupons à votre longueur ; au-delà, la nuance est filée sur commande. Le 2017-T4 couvre le tournage courant et les pistons lorsque le 4032 n'est pas imposé, et le 2011-T3 est le choix de décolletage pour les pièces de série.",
+        "Chaque barre part avec un certificat de coulée indiquant le numéro de coulée, la composition et les caractéristiques mécaniques. La tolérance sur diamètre suit la norme citée sur cette page ; si votre plan exige plus serré, envoyez-le et nous confirmons avant la coupe."
+      ],
+      "note": "Les autres nuances — 1050, 1100, 5052, 5083, 5A06, 6005A, 6061, 6063, 6082 et 7005 — sont fournies en barre sur demande.",
+      "alloys": [
+        "2011",
+        "2017",
+        "4032"
+      ],
+      "apps": [
+        "Pistons et inserts de culasse",
+        "Pièces de décolletage et raccords",
+        "Arbres, bagues et axes",
+        "Corps de vannes et collecteurs",
+        "Barres pour anodes et jeux de barres"
+      ],
+      "faq": [
+        [
+          "Puis-je commander une seule barre ?",
+          "Oui. Les dimensions en stock sont coupées à longueur et partent dès une barre. Il n'y a pas de minimum usine sur les articles en stock : le minimum ne concerne que la fabrication sur commande."
+        ],
+        [
+          "Quelle différence entre 4032 et 2017 ?",
+          "Le 4032 contient environ 12 % de silicium, ce qui limite la dilatation du piston dans son alésage à la montée en température et maintient la résistance à chaud. Le 2017-T4 s'usine plus librement et coûte moins cher, mais se dilate environ 20 % de plus par degré. Pour un piston chaud et chargé, le 4032 est le bon choix."
+        ],
+        [
+          "Quelle tolérance de diamètre s'applique ?",
+          "Celle de la norme citée sur cette page — EN 755-2 ou ASTM B221. Une tolérance plus serrée est possible sur barre tournée ; envoyez le plan et nous confirmons avant la coupe."
+        ]
+      ]
     }
   },
   "specMap": {
@@ -461,5 +507,19 @@
     "Elongation A": "allongement A",
     "Hardness": "dureté",
     "remainder": "reste"
+  },
+  "supply": {
+    "title": "Comment acheter cet alliage",
+    "sub": "Deux voies : les dimensions que nous stockons, et la fabrication sur commande. Même certificat dans les deux cas.",
+    "colMode": "Mode d'approvisionnement",
+    "colRange": "Plage de dimensions",
+    "colMoq": "Quantité minimale",
+    "modeStock": "Sur stock",
+    "modeCustom": "Fabrication sur commande",
+    "stockOnRequest": "Liste des stocks actuelle sur demande",
+    "stockMoq": "1 pièce",
+    "customMoq": "Quantité confirmée par commande",
+    "moqOneHeat": "33 t — une coulée complète",
+    "note": "Les dimensions en stock sont coupées à longueur dans nos ateliers. Les fabrications spéciales sont planifiées par coulée ; le minimum exact dépend de l'alliage et du diamètre, et nous le confirmons par écrit avant tout engagement."
   }
 }

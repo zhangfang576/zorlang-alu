@@ -55,8 +55,8 @@
   },
   "home": {
     "eyebrow": "Trực tiếp từ nhà máy · Xuất khẩu từ năm 2006",
-    "h1": "Nhôm tấm, cuộn, lá, thanh, ống và thanh định hình — trực tiếp từ nhà máy",
-    "sub": "Hai mươi ba hợp kim, sáu dạng sản phẩm, chứng chỉ thử nghiệm lô và giám định bên thứ ba trên mọi lô hàng. Giao đến hơn 40 quốc gia từ Lạc Dương, Hà Nam.",
+    "h1": "Nhôm thanh, tấm, cuộn, lá, ống và định hình — lô nhỏ, trực tiếp từ nhà máy",
+    "sub": "Hai mươi ba hợp kim, sáu dạng sản phẩm. Quy cách tồn kho giao từ một thanh và cắt theo chiều dài tại xưởng; hàng đặt riêng sản xuất theo yêu cầu của quý khách. Chứng chỉ mẻ nấu và giám định bên thứ ba cho mọi lô hàng, hơn 40 quốc gia từ Lạc Dương, Hà Nam.",
     "ctaSecondary": "Xem các hợp kim",
     "trust": [
       "Hệ thống chất lượng ISO 9001",
@@ -90,7 +90,12 @@
       "Cắt theo chiều dài, xẻ dải, cưa và anodizing tại nhà máy.",
       "Chụp ảnh đóng gói xuất khẩu theo từng pallet."
     ],
-    "heroAlt": "Các cuộn nhôm xếp chồng trong kho của nhà máy cán"
+    "heroAlt": "Các cuộn nhôm xếp chồng trong kho của nhà máy cán",
+    "service": [
+      "Tối thiểu 1 thanh với quy cách tồn kho",
+      "Cắt theo chiều dài tại xưởng",
+      "Báo giá trong 24 giờ"
+    ]
   },
   "products": {
     "h1": "Sản phẩm nhôm theo dạng và hợp kim",
@@ -116,7 +121,7 @@
     "certTitle": "Chứng nhận và báo cáo",
     "certBody": "Chứng chỉ thử nghiệm lô theo từng mẻ nấu, báo cáo kiểm tra kích thước, và giám định bên thứ ba SGS hoặc BV theo yêu cầu. Chứng chỉ đi kèm bộ chứng từ vận chuyển.",
     "inquiryTitle": "Yêu cầu báo giá cho hợp kim này",
-    "inquirySub": "Hợp kim và độ dày đã được điền sẵn từ trang này — hãy thay đổi nếu bạn cần loại khác.",
+    "inquirySub": "Hợp kim và quy cách đã được điền sẵn từ trang này — hãy thay đổi nếu bạn cần loại khác.",
     "relatedTitle": "Tất cả mác",
     "downloadNote": "PDF, 1 trang, được tạo từ dữ liệu trên trang này.",
     "usesTitle": "Ứng dụng chính",
@@ -247,7 +252,9 @@
     "askTitle": "Gửi thông số kỹ thuật",
     "askSub": "Chỉ cần hợp kim, trạng thái, độ dày, chiều rộng và số lượng là đủ để báo giá. Có bản vẽ càng tốt.",
     "appsTitle": "Ứng dụng",
-    "lengthCol": "Chiều dài / đóng gói"
+    "lengthCol": "Chiều dài / đóng gói",
+    "diameterCol": "Đường kính",
+    "standardCol": "Tiêu chuẩn"
   },
   "formPages": {
     "sheet": {
@@ -437,6 +444,45 @@
           "Anod hoá, cắt và khoan đều làm tại nhà máy. Độ dày và màu lớp phủ được thống nhất theo mẫu trước khi chạy hàng."
         ]
       ]
+    },
+    "bar": {
+      "image": "bar",
+      "imageFile": "product-aluminum-bar.jpg",
+      "h1": "Nhôm thanh tròn: cắt theo chiều dài, từ một thanh",
+      "metaTitle": "Nhà cung cấp nhôm thanh tròn — 2011, 2017, 4032 | ZORLANG",
+      "metaDesc": "Thanh nhôm tròn 2011-T3, 2017-T4 và 4032-T6, Ø6 đến Ø300 mm. Quy cách tồn kho giao từ một thanh, cắt theo chiều dài, kèm chứng chỉ mẻ nấu.",
+      "lead": "Thanh tròn là chỗ nhôm không còn là hàng hóa phổ thông. Hợp kim cho piston, hợp kim dễ cắt và hợp kim đa dụng trông giống nhau trên kệ nhưng hoàn toàn khác nhau dưới mũi dao — mác hợp kim và đường kính quan trọng hơn giá mỗi kg.",
+      "body": [
+        "4032-T6 chúng tôi dự trữ dạng thanh đến Ø80 mm và cắt theo chiều dài yêu cầu; lớn hơn phải đùn theo đơn. 2017-T4 phù hợp tiện thông thường và piston khi không chỉ định 4032; 2011-T3 là lựa chọn dễ cắt cho chi tiết hàng loạt.",
+        "Mỗi thanh xuất xưởng kèm chứng chỉ mẻ nấu ghi số mẻ, thành phần hóa học và cơ tính. Dung sai đường kính theo tiêu chuẩn nêu trên trang này; nếu bản vẽ yêu cầu chặt hơn, hãy gửi và chúng tôi xác nhận trước khi cắt."
+      ],
+      "note": "Các mác khác — 1050, 1100, 5052, 5083, 5A06, 6005A, 6061, 6063, 6082 và 7005 — cung cấp dạng thanh theo yêu cầu.",
+      "alloys": [
+        "2011",
+        "2017",
+        "4032"
+      ],
+      "apps": [
+        "Piston và đệm nắp quy lát",
+        "Chi tiết tiện hàng loạt và phụ kiện",
+        "Trục, bạc lót và chốt",
+        "Thân van và cổ góp",
+        "Vật liệu anod và thanh cái"
+      ],
+      "faq": [
+        [
+          "Tôi có thể đặt một thanh không?",
+          "Có. Quy cách tồn kho được cắt theo chiều dài và giao từ một thanh. Hàng tồn kho không có mức tối thiểu của nhà máy; mức tối thiểu chỉ áp dụng cho hàng sản xuất theo đơn."
+        ],
+        [
+          "4032 khác 2017 ở điểm nào?",
+          "4032 chứa khoảng 12% silic, giúp piston giữ kín trong lòng xy-lanh khi nóng lên và duy trì độ bền ở nhiệt độ cao. 2017-T4 tiện dễ hơn và rẻ hơn nhưng giãn nở nhiều hơn khoảng 20% mỗi độ. Với piston nóng, tải cao, 4032 là lựa chọn đúng."
+        ],
+        [
+          "Dung sai đường kính áp dụng thế nào?",
+          "Theo tiêu chuẩn nêu trên trang này — EN 755-2 hoặc ASTM B221. Thanh tiện có thể đạt dung sai chặt hơn; gửi bản vẽ, chúng tôi xác nhận trước khi cắt."
+        ]
+      ]
     }
   },
   "specMap": {
@@ -461,5 +507,19 @@
     "Elongation A": "độ giãn dài A",
     "Hardness": "độ cứng",
     "remainder": "phần còn lại"
+  },
+  "supply": {
+    "title": "Cách mua hợp kim này",
+    "sub": "Hai hình thức: quy cách có sẵn trong kho và sản xuất theo yêu cầu. Cả hai đều có cùng loại chứng chỉ.",
+    "colMode": "Hình thức cung cấp",
+    "colRange": "Dải quy cách",
+    "colMoq": "Số lượng tối thiểu",
+    "modeStock": "Hàng tồn kho",
+    "modeCustom": "Sản xuất theo đơn",
+    "stockOnRequest": "Danh mục tồn kho hiện tại theo yêu cầu",
+    "stockMoq": "1 thanh",
+    "customMoq": "Số lượng xác nhận theo từng đơn",
+    "moqOneHeat": "33 tấn — một mẻ nấu",
+    "note": "Quy cách tồn kho được cắt theo chiều dài tại xưởng. Hàng sản xuất theo đơn được xếp lịch theo mẻ nấu; mức tối thiểu chính xác phụ thuộc hợp kim và đường kính, chúng tôi xác nhận bằng văn bản trước khi quý khách quyết định."
   }
 }

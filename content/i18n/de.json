@@ -55,8 +55,8 @@
   },
   "home": {
     "eyebrow": "Direkt ab Werk · Export seit 2006",
-    "h1": "Aluminiumblech, Coil, Folie, Rundstab, Rohr und Profil — direkt vom Werk",
-    "sub": "Dreiundzwanzig Legierungen, sechs Produktformen, Werkszeugnisse und Drittprüfung bei jeder Lieferung. Versand in über 40 Länder ab Luoyang, Henan.",
+    "h1": "Aluminium Rundstab, Blech, Coil, Folie, Rohr und Profil — Kleinserien, ab Werk",
+    "sub": "Dreiundzwanzig Legierungen, sechs Produktformen. Lagerabmessungen ab einem Stück, Zuschnitt auf Länge im Haus; Sonderchargen nach Ihrer Spezifikation. Werkzeugnis und Fremdprüfung zu jeder Lieferung, 40+ Länder ab Luoyang, Henan.",
     "ctaSecondary": "Legierungen entdecken",
     "trust": [
       "Qualitätsmanagement nach ISO 9001",
@@ -90,7 +90,12 @@
       "Zuschnitt, Längsteilen, Sägen und Eloxieren im Haus.",
       "Exportverpackung, fotografiert pro Palette."
     ],
-    "heroAlt": "Gestapelte Aluminiumcoils im Lager eines Walzwerks"
+    "heroAlt": "Gestapelte Aluminiumcoils im Lager eines Walzwerks",
+    "service": [
+      "Ab 1 Stück bei Lagerware",
+      "Zuschnitt auf Länge im Haus",
+      "Angebot innerhalb von 24 Stunden"
+    ]
   },
   "products": {
     "h1": "Aluminiumprodukte nach Form und Legierung",
@@ -116,7 +121,7 @@
     "certTitle": "Zertifizierung und Berichte",
     "certBody": "Werkszeugnis pro Schmelze, Maßprüfbericht und auf Wunsch Drittprüfung durch SGS oder BV. Die Zeugnisse werden mit den Versandpapieren übergeben.",
     "inquiryTitle": "Angebot für diese Legierung anfordern",
-    "inquirySub": "Legierung und Dicke sind aus dieser Seite vorausgefüllt — ändern Sie sie, wenn Sie etwas anderes benötigen.",
+    "inquirySub": "Legierung und Abmessung sind aus dieser Seite vorausgefüllt — ändern Sie sie, wenn Sie etwas anderes benötigen.",
     "relatedTitle": "Alle Legierungen",
     "downloadNote": "PDF, 1 Seite, erzeugt aus den Daten dieser Seite.",
     "usesTitle": "Hauptanwendungen",
@@ -247,7 +252,9 @@
     "askTitle": "Spezifikation senden",
     "askSub": "Legierung, Zustand, Dicke, Breite und Menge genügen für ein Angebot. Zeichnungen willkommen.",
     "appsTitle": "Wohin es geht",
-    "lengthCol": "Länge / Verpackung"
+    "lengthCol": "Länge / Verpackung",
+    "diameterCol": "Durchmesser",
+    "standardCol": "Norm"
   },
   "formPages": {
     "sheet": {
@@ -437,6 +444,45 @@
           "Eloxieren, Sägen und Bohren laufen komplett im Haus. Schichtdicke und Farbe werden vor dem Lauf gegen ein Muster abgestimmt."
         ]
       ]
+    },
+    "bar": {
+      "image": "bar",
+      "imageFile": "product-aluminum-bar.jpg",
+      "h1": "Aluminium Rundstab: auf Länge geschnitten, ab einem Stab",
+      "metaTitle": "Aluminium Rundstab Lieferant — 2011, 2017, 4032 | ZORLANG",
+      "metaDesc": "Rundstäbe aus 2011-T3, 2017-T4 und 4032-T6 von Ø6 bis Ø300 mm. Lagerabmessungen ab einem Stab, auf Länge geschnitten, mit Werkzeugnis.",
+      "lead": "Beim Rundstab hört Aluminium auf, Massenware zu sein. Eine Kolbenlegierung, eine Automatenlegierung und eine Allroundlegierung sehen im Regal gleich aus und verhalten sich an der Spindel völlig anders. Legierung und Durchmesser zählen daher mehr als der Kilopreis.",
+      "body": [
+        "4032-T6 halten wir als Stab bis Ø80 mm vor und schneiden ihn auf Ihre Länge; darüber wird die Legierung auf Bestellung stranggepresst. 2017-T4 deckt allgemeine Drehteile und Kolben ab, wenn 4032 nicht vorgeschrieben ist; 2011-T3 ist die Automatenlegierung für Seriendrehteile.",
+        "Jeder Stab geht mit einem Werkzeugnis hinaus, das Charge, Chemie und mechanische Werte nennt. Die Durchmessertoleranz folgt der auf dieser Seite genannten Norm; verlangt Ihre Zeichnung engere Werte, senden Sie sie — wir bestätigen vor dem Zuschnitt."
+      ],
+      "note": "Weitere Legierungen — 1050, 1100, 5052, 5083, 5A06, 6005A, 6061, 6063, 6082 und 7005 — liefern wir auf Anfrage als Stab.",
+      "alloys": [
+        "2011",
+        "2017",
+        "4032"
+      ],
+      "apps": [
+        "Kolben und Zylinderkopfeinsätze",
+        "Automaten- und Fittingsteile",
+        "Wellen, Buchsen und Bolzen",
+        "Ventilgehäuse und Krümmer",
+        "Anoden- und Stromschienenmaterial"
+      ],
+      "faq": [
+        [
+          "Kann ich einen einzelnen Stab bestellen?",
+          "Ja. Lagerabmessungen werden auf Länge geschnitten und ab einem Stab geliefert. Für Lagerware gibt es kein Werkminimum; das Minimum gilt nur für Sonderfertigungen."
+        ],
+        [
+          "Worin unterscheiden sich 4032 und 2017?",
+          "4032 enthält rund 12 % Silizium; das hält den Kolben bei Erwärmung eng in der Bohrung und sichert Festigkeit bei Temperatur. 2017-T4 lässt sich freier zerspanen und ist günstiger, dehnt sich aber je Grad etwa 20 % stärker aus. Für heiße, hoch belastete Kolben ist 4032 die richtige Wahl."
+        ],
+        [
+          "Welche Durchmessertoleranz gilt?",
+          "Die der hier genannten Norm — EN 755-2 oder ASTM B221. Engere Toleranzen sind am gedrehten Stab möglich; Zeichnung senden, wir bestätigen vor dem Zuschnitt."
+        ]
+      ]
     }
   },
   "specMap": {
@@ -461,5 +507,19 @@
     "Elongation A": "Bruchdehnung A",
     "Hardness": "Härte",
     "remainder": "Rest"
+  },
+  "supply": {
+    "title": "So kaufen Sie diese Legierung",
+    "sub": "Zwei Wege: Abmessungen ab Lager und Fertigung nach Ihrer Spezifikation. Beide mit demselben Zeugnis.",
+    "colMode": "Bezugsweg",
+    "colRange": "Abmessungsbereich",
+    "colMoq": "Mindestmenge",
+    "modeStock": "Ab Lager",
+    "modeCustom": "Sonderfertigung",
+    "stockOnRequest": "Aktuelle Lagerliste auf Anfrage",
+    "stockMoq": "1 Stück",
+    "customMoq": "Menge je Auftrag bestätigt",
+    "moqOneHeat": "33 t — eine vollständige Charge",
+    "note": "Lagerabmessungen werden im Haus auf Länge geschnitten. Sonderfertigungen werden chargenweise eingeplant; die genaue Mindestmenge hängt von Legierung und Durchmesser ab und wird vor Auftragserteilung schriftlich bestätigt."
   }
 }

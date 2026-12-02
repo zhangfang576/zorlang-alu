@@ -15,6 +15,15 @@ const exists = (p) => fs.existsSync(path.join(ROOT, p));
 
 const site = readJson('site.config.json');
 const alloys = readJson('content/alloys.json');
+
+// 首页与列表的牌号顺序：1050 保流量入口，4032/2017/6061/6082 是成交牌号，其余按数字升序
+const ALLOY_PRIORITY = ['1050', '4032', '2017', '6061', '6082'];
+alloys.alloys.sort((a, b) => {
+  const ia = ALLOY_PRIORITY.indexOf(a.id);
+  const ib = ALLOY_PRIORITY.indexOf(b.id);
+  if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  return a.id.localeCompare(b.id, 'en', { numeric: true });
+});
 const LOCALES = site.locales;
 const NEWS_LOCALES = ['en', 'zh-CN'];
 
